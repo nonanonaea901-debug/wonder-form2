@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دليل المؤثرة — وندر حياة</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--g50:#F0FAF4;--g100:#C8EDD5;--g200:#9FD9B4;--g400:#4DB97A;--g600:#2E8A52;--g800:#1A5C35;--g900:#0D3D22;--cream:#F6FCF8}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Tajawal',sans-serif;background:var(--cream);color:var(--g900);overflow-x:hidden}
+  body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse 55% 35% at 5% 0%,rgba(200,237,213,.35) 0%,transparent 55%),radial-gradient(ellipse 45% 40% at 95% 95%,rgba(159,217,180,.2) 0%,transparent 55%)}
+  .page{position:relative;z-index:1;max-width:680px;margin:0 auto;padding:0 1.5rem 5rem}
+  .cover{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4rem 2rem;position:relative;overflow:hidden}
+  .bp{position:absolute;font-size:130px;opacity:.055;pointer-events:none;animation:drift 12s ease-in-out infinite}
+  .bp.a{top:-20px;left:-30px}.bp.b{bottom:-30px;right:-20px;font-size:100px;animation-delay:3s}
+  @keyframes drift{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-14px) rotate(6deg)}}
+  .brand-tag{font-size:11px;letter-spacing:.32em;color:var(--g600);text-transform:uppercase;margin-bottom:1.5rem;display:flex;align-items:center;gap:12px}
+  .tl{width:32px;height:.5px;background:var(--g600);opacity:.7}
+  .icon-wrap{margin-bottom:1.5rem;animation:bloom 3s ease-in-out infinite}
+  @keyframes bloom{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+  .cover-title{font-family:'Playfair Display',serif;font-size:clamp(30px,7vw,54px);font-weight:400;color:var(--g900);line-height:1.15;margin-bottom:.4rem}
+  .cover-title span{font-style:italic;color:var(--g600)}
+  .cover-sub{font-size:14px;color:#4a7a5a;letter-spacing:.08em;margin-bottom:2rem}
+  .orn{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:2rem}
+  .ol{width:48px;height:.5px;background:linear-gradient(90deg,transparent,var(--g400),transparent)}
+  .od{width:5px;height:5px;border-radius:50%;background:var(--g400);opacity:.7}
+  .oq{width:7px;height:7px;background:var(--g400);transform:rotate(45deg);opacity:.85}
+  .cover-intro{font-size:15px;font-weight:300;line-height:2;color:#2d5a3d;max-width:480px}
+  .cover-intro strong{font-weight:500;color:var(--g800)}
+  .slide{background:rgba(255,255,255,.78);backdrop-filter:blur(14px);border:.5px solid rgba(159,217,180,.5);border-radius:20px;padding:2rem 1.75rem;margin-bottom:1.5rem;position:relative;overflow:hidden}
+  .slide-num{font-size:10px;font-weight:700;letter-spacing:.2em;color:var(--g600);text-transform:uppercase;margin-bottom:.5rem}
+  .slide-title{font-family:'Playfair Display',serif;font-size:22px;font-weight:400;color:var(--g900);margin-bottom:1.2rem;padding-bottom:.8rem;border-bottom:.5px solid rgba(159,217,180,.4)}
+  .slide-title span{font-style:italic;color:var(--g600)}
+  .slide-text{font-size:14.5px;font-weight:300;line-height:2;color:var(--g800)}
+  .slide-text strong{font-weight:500;color:var(--g900)}
+  .points{margin-top:1rem}
+  .point{display:flex;align-items:flex-start;gap:12px;margin-bottom:1rem;padding:1rem 1.2rem;background:var(--g50);border-radius:12px;border:.5px solid var(--g100)}
+  .point-icon{font-size:20px;flex-shrink:0;margin-top:2px}
+  .point-text{font-size:13.5px;line-height:1.8;color:var(--g800)}
+  .point-text strong{color:var(--g900);font-weight:500}
+  .steps{margin-top:1rem}
+  .step{display:flex;align-items:flex-start;gap:14px;margin-bottom:1rem}
+  .step-num{width:32px;height:32px;border-radius:50%;background:var(--g800);color:#fff;font-size:13px;font-weight:500;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .step-text{font-size:13.5px;line-height:1.8;color:var(--g800);padding-top:5px}
+  .dd-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:1rem}
+  .dd-box{border-radius:12px;padding:1rem;border:.5px solid}
+  .dd-yes{background:#f0fdf4;border-color:#86efac}
+  .dd-no{background:#fff1f2;border-color:#fca5a5}
+  .dd-label{font-size:11px;font-weight:700;letter-spacing:.1em;margin-bottom:.5rem}
+  .dd-yes .dd-label{color:#166534}
+  .dd-no .dd-label{color:#991b1b}
+  .dd-item{font-size:13px;line-height:1.7;color:#374151;margin-bottom:.3rem}
+  .principles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:1rem}
+  .principle{background:var(--g50);border:.5px solid var(--g100);border-radius:12px;padding:1rem;text-align:center}
+  .principle-icon{font-size:24px;margin-bottom:.5rem}
+  .principle-title{font-size:13px;font-weight:500;color:var(--g900);margin-bottom:.3rem}
+  .principle-text{font-size:12px;color:#4a7a5a;line-height:1.6}
+  .cover-end{text-align:center;padding:3rem 2rem;margin-top:1rem}
+  .end-title{font-family:'Playfair Display',serif;font-size:32px;font-weight:400;color:var(--g900);margin-bottom:.5rem}
+  .end-title span{font-style:italic;color:var(--g600)}
+  .end-brand{font-size:12px;letter-spacing:.25em;color:var(--g600);text-transform:uppercase;margin-top:1rem}
+  @media(max-width:500px){.dd-grid,.principles{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="cover">
+  <div class="bp a">🌿</div><div class="bp b">🍃</div>
+  <div class="brand-tag"><span class="tl"></span>Wonder Hayah<span class="tl"></span></div>
+  <div class="icon-wrap">
+    <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+      <circle cx="32" cy="32" r="31" stroke="#9FD9B4" stroke-width="0.5"/>
+      <path d="M32 54 C32 54 32 28 32 20" stroke="#2E8A52" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M32 38 C26 34 18 35 16 28 C22 26 30 30 32 38Z" fill="#4DB97A" opacity="0.7"/>
+      <path d="M32 30 C26 25 19 24 18 17 C24 16 31 22 32 30Z" fill="#2E8A52" opacity="0.8"/>
+      <path d="M32 34 C38 30 45 31 47 24 C41 22 34 27 32 34Z" fill="#9FD9B4" opacity="0.75"/>
+      <path d="M32 26 C38 21 44 20 45 13 C39 12 33 18 32 26Z" fill="#4DB97A" opacity="0.65"/>
+      <path d="M32 20 C29 15 30 10 32 8 C34 10 35 15 32 20Z" fill="#2E8A52" opacity="0.9"/>
+      <circle cx="32" cy="31" r="3" fill="#1A5C35" opacity="0.6"/>
+      <circle cx="32" cy="31" r="1.5" fill="#A8C5A0" opacity="0.9"/>
+    </svg>
+  </div>
+  <div class="cover-title">Marketing Policy<br><span>Wonder Hayah</span></div>
+  <div class="cover-sub">دليل المؤثرة — Health &amp; Wellness</div>
+  <div class="orn"><span class="ol"></span><span class="od"></span><span class="oq"></span><span class="od"></span><span class="ol"></span></div>
+  <p class="cover-intro">صديقة كل بنية عراقية في رحلتها نحو حياة أصح وأجمل.<br>نأمّن لها أفضل منتجات الصحة والتغذية ونكون وياها <strong>خطوة بخطوة</strong><br>حتى تحصل على الصحة والحيوية التي تحلم بيها.</p>
+</div>
+<div class="slide"><div class="slide-num">01</div><div class="slide-title">من <span>نحن؟</span></div><div class="slide-text">نحن صديقات كل بنية عراقية في رحلتها نحو الحياة الصحية.<br><br>نأمّن لها <strong>منتجات الصحة والتغذية الأصلية</strong> ونكون وياها خطوة بخطوة بمساعدة فريق من أخصائيات التغذية والصيدلانيات والمدربات المعتمدات.</div></div>
+<div class="slide"><div class="slide-num">02</div><div class="slide-title">شنو <span>هدفنا؟</span></div><div class="slide-text">نساعد كل بنية عراقية تعيش حياة أصح وأسعد، نحل مشاكل الوزن والتغذية والصحة العامة بمساعدة فريق من أخصائيات التغذية والمدربات المعتمدات.</div></div>
+<div class="slide"><div class="slide-num">03</div><div class="slide-title"><span>مبادئنا</span></div>
+  <div class="principles">
+    <div class="principle"><div class="principle-icon">🌿</div><div class="principle-title">مصداقية وشفافية</div><div class="principle-text">نتعامل بوضوح تام مع كل زبونة ومؤثرة</div></div>
+    <div class="principle"><div class="principle-icon">💚</div><div class="principle-title">راحة الزبونة</div><div class="principle-text">تجربتها وإرضاؤها هي غايتنا الأولى</div></div>
+    <div class="principle"><div class="principle-icon">🤝</div><div class="principle-title">لطافة وودية</div><div class="principle-text">نتعامل مع الجميع بتواضع واحترام</div></div>
+    <div class="principle"><div class="principle-icon">🥗</div><div class="principle-title">تجربة صحية</div><div class="principle-text">نسعى لتقديم تجربة صحية مميزة في كل خطوة</div></div>
+  </div>
+</div>
+<div class="slide"><div class="slide-num">04</div><div class="slide-title">وعدنا <span>لكِ</span></div><div class="slide-text">لكل صديقة من أصدقاء وندر حياة:</div>
+  <div class="points">
+    <div class="point"><div class="point-icon">🌿</div><div class="point-text"><strong>متابعة كل استشارة</strong> خطوة بخطوة والالتزام معك حتى الوصول للنتيجة الصحية المتفق عليها</div></div>
+    <div class="point"><div class="point-icon">✅</div><div class="point-text"><strong>ضمانة تأمين منتجات الصحة الأصلية</strong> — أي منتج غير أصلي يُستبدل من باب البيت مع التعويض</div></div>
+    <div class="point"><div class="point-icon">🥼</div><div class="point-text">فريق من <strong>أخصائيات التغذية والمدربات المعتمدات</strong> جاهزات لمساعدتك في كل وقت</div></div>
+  </div>
+</div>
+<div class="slide"><div class="slide-num">05</div><div class="slide-title">نقاط <span>التسويق الثلاث</span></div>
+  <div class="points">
+    <div class="point"><div class="point-icon">1️⃣</div><div class="point-text">ذكر وجود <strong>استشارات مجانية</strong> وأخصائيات تغذية ومدربات معتمدات لدى فريق وندر حياة، ومنتجات صحية أصلية مع الضمانة</div></div>
+    <div class="point"><div class="point-icon">2️⃣</div><div class="point-text">التركيز على <strong>تجربتكِ الشخصية</strong> مع وندر حياة — الاستشارة الصحية والمنتجات بطريقة واقعية بعيدة عن الإعلانات الموجهة</div></div>
+    <div class="point"><div class="point-icon">3️⃣</div><div class="point-text">ذكر <strong>طريقة الحصول على الاستشارة المجانية</strong> — تعبئة الاستبيان المرسل للحصول على خطة صحية مخصصة</div></div>
+  </div>
+</div>
+<div class="slide"><div class="slide-num">06</div><div class="slide-title">خطوات <span>الاستشارة</span></div>
+  <div class="steps">
+    <div class="step"><div class="step-num">1</div><div class="step-text">التواصل وإرسال رسالة على صفحة انستاغرام وندر حياة</div></div>
+    <div class="step"><div class="step-num">2</div><div class="step-text">إرسال استبيان بأسئلة للمساعدة في الاستشارة الصحية</div></div>
+    <div class="step"><div class="step-num">3</div><div class="step-text">تحديد موعد للاستشارة المجانية</div></div>
+    <div class="step"><div class="step-num">4</div><div class="step-text">تتواصل أخصائية التغذية في الوقت المحدد لإعطاء الاستشارة</div></div>
+  </div>
+</div>
+<div class="slide"><div class="slide-num">07</div><div class="slide-title">اشتراطات <span>التصوير</span></div>
+  <div class="dd-grid">
+    <div class="dd-box dd-yes"><div class="dd-label">✓ مطلوب</div><div class="dd-item">جودة تصوير 12MP على الأقل</div><div class="dd-item">مكان نظيف ومضيء ومريح</div><div class="dd-item">إطلالة رياضية أو صحية مناسبة</div><div class="dd-item">إظهار منتجات وندر حياة خلال التصوير</div><div class="dd-item">خلفية طبيعية أو منزل مرتب</div></div>
+    <div class="dd-box dd-no"><div class="dd-label">✗ يُتجنب</div><div class="dd-item">جودة تصوير ضعيفة أو ضبابية</div><div class="dd-item">خلفيات مشتتة أو فوضوية</div><div class="dd-item">الترويج لمنتجات غير موثوقة علمياً</div><div class="dd-item">جميع المنتجات من ماركة واحدة</div><div class="dd-item">محتوى إعلاني موجه ومباشر</div></div>
+  </div>
+</div>
+<div class="slide"><div class="slide-num">08</div><div class="slide-title">شروط <span>النشر</span></div>
+  <div class="points">
+    <div class="point"><div class="point-icon">📋</div><div class="point-text">يتم <strong>الاتفاق على محتوى الإعلان</strong> قبل التصوير وتحديد تاريخ للنشر</div></div>
+    <div class="point"><div class="point-icon">🥗</div><div class="point-text">اختيار المنتجات الصحية <strong>يتم بعد الاستشارة</strong> وحسب الحالة (تحددها الأخصائية)</div></div>
+    <div class="point"><div class="point-icon">🎯</div><div class="point-text">التركيز على <strong>التجربة الشخصية</strong> مع وندر حياة والاستشارة الصحية المخصصة</div></div>
+    <div class="point"><div class="point-icon">✉️</div><div class="point-text"><strong>إرسال محتوى الإعلان قبل نشره</strong> للتأكد من موافقته لجميع الشروط</div></div>
+  </div>
+</div>
+<div class="cover-end">
+  <div class="end-title">Good luck! <span>🌿</span></div>
+  <div class="end-brand">Wonder Hayah · Health &amp; Wellness</div>
+</div>
+</div>
+</body>
+</html>
